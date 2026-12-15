@@ -495,3 +495,5 @@ body.solo { display: block; }
 body.solo .panel { overflow: visible; max-width: 1240px; margin: 0 auto; }
 body.solo .meta { grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) minmax(0, 2fr); }
 @media (max-width: 620px) { body.solo .meta { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } body.solo .meta div:last-child { grid-column: 1 / -1; } }
+body.solo .lede { max-width: 62ch; }
+body.solo .body h3 { max-width: none; }
